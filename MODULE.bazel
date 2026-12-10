@@ -65,9 +65,9 @@ http_archive(
 http_archive(
     name = "tree_archive",
     build_file = "@//bazel:tree.BUILD",
-    integrity = "sha256-2Jy0PzRltH3Sl6E1mr7/liKvAcdPCVNAvFwd/oWld2A=",
-    strip_prefix = "tree-master",
-    urls = ["https://github.com/deepmind/tree/archive/master.zip"],
+    integrity = "sha256-c4lUblGbmCBRfzu15rAj4Hqv28W8g0Nvnz1f97uk3RA=",
+    strip_prefix = "tree-433d06c398f18d2f2c4cc0990ee508a84fa008f8",
+    urls = ["https://github.com/deepmind/tree/archive/433d06c398f18d2f2c4cc0990ee508a84fa008f8.zip"],
 )
 
 ################################
