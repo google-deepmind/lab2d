@@ -36,7 +36,6 @@ class FileReaderTest : public ::testing::Test {
     std::string temp_dir = GetTempDirectory();
     root_path_ = temp_dir + "/dmlab2d_filereader_test";
     CHECK(MakeDirectory(root_path_));
-    std::string content;
     contents_.reserve(30);
     contents_.append(10, '1');
     contents_.append(10, '2');

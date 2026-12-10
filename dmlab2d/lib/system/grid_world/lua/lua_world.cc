@@ -81,7 +81,6 @@ std::string ReadHitTypeArg(lua_State* L, int index, World::HitArg* type) {
 lua::ReadResult ReadOrders(const lua::TableRef& orders,
                            std::vector<World::UpdateOrder>* update_orders) {
   for (int i = 1, e = orders.ArraySize(); i <= e; ++i) {
-    std::string value;
     World::UpdateOrder update_order;
     if (!IsFound(orders.LookUp(i, &update_order.name))) {
       lua::TableRef name_function;

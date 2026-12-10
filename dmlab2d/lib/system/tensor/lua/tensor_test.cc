@@ -960,7 +960,6 @@ return tensor.ByteTensor{file = {name = path .. 'bad_file.bin'}}
 )";
 
 TEST_F(LuaTensorTest, kBadFileName) {
-  std::string temp_dir = testing::TempDir() + "/";
   ASSERT_THAT(lua::PushScript(L, kBadFileName, "kBadFileName"),
               IsOkAndHolds(1));
   lua::Push(L, CreateBytesRawFile());
